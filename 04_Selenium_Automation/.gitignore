@@ -1,0 +1,17 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+Reports/*
+!Reports/.gitkeep
+
+Screenshots/*
+!Screenshots/.gitkeep
+
+Logs/*
+!Logs/.gitkeep
+
+Configuration/config.ini
