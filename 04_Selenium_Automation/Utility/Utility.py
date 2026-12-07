@@ -54,7 +54,7 @@ class CommonFunction:
         # Generate filename with current date & time -> convert to string
 
         current_time = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
-        log_filename = f".\\Logs\\SwagLabLogs{current_time}.log"
+        log_filename = f".\\Logs\\OpenCart{current_time}.log"
 
         #The f stands for formatted string literal (also called an f-string)
 

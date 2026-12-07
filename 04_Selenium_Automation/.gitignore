@@ -5,13 +5,21 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+# HTML test reports
 Reports/*
+!Reports/*.html
 !Reports/.gitkeep
 
+# Test execution screenshots
 Screenshots/*
+!Screenshots/*.png
+!Screenshots/*.jpg
+!Screenshots/*.jpeg
 !Screenshots/.gitkeep
 
+# OpenCart execution logs
 Logs/*
+!Logs/OpenCart*.log
 !Logs/.gitkeep
 
 Configuration/config.ini
