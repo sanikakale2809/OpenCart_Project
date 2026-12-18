@@ -50,6 +50,20 @@ class CommonFunction:
         return value
 
     @staticmethod
+    def getAppEA():
+        config = configparser.RawConfigParser()
+        config.read(".\\Configuration\\config.ini")
+        value = config.get("App_Credentials", "Email Address")
+        return value
+
+    @staticmethod
+    def getAppPWD():
+        config = configparser.RawConfigParser()
+        config.read(".\\Configuration\\config.ini")
+        value = config.get("App_Credentials", "Password")
+        return value
+
+    @staticmethod
     def loggen():
         # Generate filename with current date & time -> convert to string
 
@@ -69,7 +83,7 @@ class CommonFunction:
     @staticmethod
     def getDataFromExcel(rowIndex, colIndex):
         workbook = openpyxl.load_workbook(
-            "C:\\Users\\Bhavesh\\Sanika\\Open Cart Project\\Selenium_Automation\\TestData\\OpenCart.xlsx")
+            "C:\\Users\\Bhavesh\\Sanika\\OpenCart_Project\\04_Selenium_Automation\\TestData\\OpenCart.xlsx")
         sheet = workbook['Sheet1']
 
         cellValue = sheet.cell(rowIndex, colIndex).value
