@@ -22,9 +22,9 @@ class TestLogin:
         self.logger.info("-----Click On Login-----")
 
         login = OpenCartLoginPage(driver)
-        login.enterEmailAddress("sanikakale@gmail.com")
+        login.enterEmailAddress(CommonFunction.getDataFromExcel(9,2))
         self.logger.info("-----Entered Email Address-----")
-        login.enterPassword("PRMITR")
+        login.enterPassword(CommonFunction.getDataFromExcel(9,3))
         self.logger.info("-----Entered Password-----")
         login.clickLgnBtn()
         self.logger.info("-----Click On Login Button-----")
@@ -32,7 +32,7 @@ class TestLogin:
 
         account = OpenCartAccountPage(driver)
         actMyAccountText = account.gettextMyAccount()
-        expectedMyAccountText = "My Account"
+        expectedMyAccountText = CommonFunction.getDataFromExcel(9,4)
 
         if expectedMyAccountText == actMyAccountText:
             self.logger.info("----------expected My Account Text and Act My Account Test is matched")
